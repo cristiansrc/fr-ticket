@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ff6600;
+  --color-primary-dark: #e65c00;
+  --color-dark: #161616;
+  --color-dark-light: #1f1f1f;
+  --color-text: #333333;
+  --color-text-light: #666666;
+  --color-text-white: #ffffff;
+  --color-bg-light: #f8f9fa;
+  --color-border: #e0e0e0;
+  --color-success: #27ae60;
+  --color-warning: #f39c12;
+  --color-error: #ff6600;
+  --color-main-header: #242424;
+  --color-top-header-text: #b3b3b3;
+  --color-footer-border: #4e4e4e;
+  --color-footer-text: #cccccc;
+}
+
+/* Base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  color: var(--color-text);
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+  /* Responsive padding-top for fixed header */
+  /* Mobile: top-header (40px) + main-header (56px) = 96px */
+  padding-top: 96px;
+}
+
+@media (min-width: 640px) {
+  body {
+    /* Tablet/Desktop: top-header (40px) + main-header (64px) = 104px */
+    padding-top: 104px;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    /* Desktop with full nav: top-header (40px) + main-header (64px) = 104px */
+    padding-top: 104px;
+  }
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--color-primary-dark);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Line clamp utility (not in Tailwind v4 by default) */
+.line-clamp-1 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+}
+
+.line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}

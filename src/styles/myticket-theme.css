@@ -1,0 +1,50 @@
+/* Variables CSS del tema myticket */
+/* Estas variables replican la paleta de colores de los templates HTML originales */
+
+:root {
+  --color-primary: #ff6600;
+  --color-primary-dark: #e65c00;
+  --color-dark: #161616;
+  --color-dark-light: #1f1f1f;
+  --color-text: #333333;
+  --color-text-light: #666666;
+  --color-text-white: #ffffff;
+  --color-bg-light: #f8f9fa;
+  --color-border: #e0e0e0;
+  --color-success: #27ae60;
+  --color-warning: #f39c12;
+  --color-error: #ff6600;
+  --color-main-header: #242424;
+  --color-top-header-text: #b3b3b3;
+  --color-footer-border: #4e4e4e;
+  --color-footer-text: #cccccc;
+
+  /* Header */
+  --header-top-bg: #161616;
+  --header-top-text: #b3b3b3;
+  --header-main-bg: #242424;
+
+  /* Footer */
+  --footer-top-bg: #1f1f1f;
+  --footer-top-text: #cccccc;
+  --footer-main-bg: #1f1f1f;
+  --footer-main-text: #cccccc;
+
+  /* Fonts */
+  --font-primary: 'Open Sans', sans-serif;
+}
+
+/* Utility classes for myticket theme */
+.myticket-section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.myticket-section-subtitle {
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+  margin-bottom: 2rem;
+}
